@@ -77,5 +77,9 @@ function xmldb_streamvoice_upgrade($oldversion) {
         upgrade_mod_savepoint(true, 2026112900, 'streamvoice');
     }
 
+    if ($oldversion < 2026112901) {
+        upgrade_mod_savepoint(true, 2026112901, 'streamvoice');
+    }
+
     return true;
 }

@@ -28,7 +28,7 @@ A short Hebrew overview for the people who run an institution's systems. It uses
 
 ## Requirements
 
-* Moodle 4.5 or later. The plugin is developed and tested on Moodle 4.5, and `version.php` requires that release.
+* Moodle 4.5 through 5.3. The plugin is developed and tested on Moodle 4.5. `version.php` requires Moodle 4.5 (`2024100700`) and supports branches 405 to 503 only.
 * The [Stream](https://moodle.org/plugins/local_stream) local plugin, `local_stream` 2023060700 or later.
 * A Stream account, as described above. `local_stream` must be installed, and the account's Stream URL and API key must be saved in it.
 * A camera and microphone for each student who records a defense.
