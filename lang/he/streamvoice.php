@@ -106,6 +106,8 @@ $string['gradebreakdown'] = '{$a->grade} = עקביות {$a->consistency} × {$a
 $string['recommendedgrade'] = 'ציון מומלץ';
 $string['aidefense'] = 'ציון בינה להגנה';
 $string['workgrade'] = 'ציון לעבודה';
+$string['gradeitem:work'] = 'העבודה שהוגשה';
+$string['grade_work_name'] = 'העבודה שהוגשה';
 $string['defensegrade'] = 'ציון להגנה';
 $string['answernum'] = 'תשובה {$a}';
 $string['defensehow'] = 'כל תשובה מקבלת ציון מ־0 עד 100 לפי המחוון. ציון ההגנה הוא הממוצע של התשובות, ומוצג מתוך {$a}.';

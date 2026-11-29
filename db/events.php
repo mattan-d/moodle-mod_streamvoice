@@ -27,6 +27,6 @@ defined('MOODLE_INTERNAL') || die();
 $observers = [
     [
         'eventname' => '\core\event\course_module_created',
-        'callback' => 'streamvoice_course_module_created',
+        'callback' => '\mod_streamvoice\observer::course_module_created',
     ],
 ];

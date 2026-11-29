@@ -106,6 +106,8 @@ $string['gradebreakdown'] = '{$a->grade} = consistency {$a->consistency} × {$a-
 $string['recommendedgrade'] = 'Recommended score';
 $string['aidefense'] = 'AI defense score';
 $string['workgrade'] = 'Grade for the work';
+$string['gradeitem:work'] = 'Submitted work';
+$string['grade_work_name'] = 'Submitted work';
 $string['defensegrade'] = 'Defense grade';
 $string['answernum'] = 'Answer {$a}';
 $string['defensehow'] = 'Each answer is scored from 0 to 100 against the rubric. The defense grade is their average, shown out of {$a}.';

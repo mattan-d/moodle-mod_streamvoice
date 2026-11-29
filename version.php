@@ -25,10 +25,10 @@
 defined('MOODLE_INTERNAL') || die();
 
 $plugin->component = 'mod_streamvoice';
-$plugin->version = 2026112600;
-$plugin->requires = 2017111300;
+$plugin->version = 2026112900;
+$plugin->requires = 2024100700;
 $plugin->maturity = MATURITY_ALPHA;
-$plugin->release = '0.1.3';
+$plugin->release = '0.1.4';
 $plugin->dependencies = [
     'local_stream' => 2023060700,
 ];
