@@ -25,11 +25,11 @@
 defined('MOODLE_INTERNAL') || die();
 
 $plugin->component = 'mod_streamvoice';
-$plugin->version = 2026112901;
+$plugin->version = 2026120800;
 $plugin->requires = 2024100700; // Moodle 4.5.0.
 $plugin->supported = [405, 503]; // Moodle 4.5 through 5.3.
 $plugin->maturity = MATURITY_ALPHA;
-$plugin->release = '0.1.5';
+$plugin->release = '0.1.6';
 $plugin->dependencies = [
     'local_stream' => 2023060700,
 ];
